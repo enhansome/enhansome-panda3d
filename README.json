@@ -19,7 +19,7 @@
             "open_issues": 18,
             "owner": "lettier",
             "repo": "3d-game-shaders-for-beginners",
-            "stars": 20180,
+            "stars": 20195,
             "topics": [
               "3d",
               "3d-graphics",
@@ -181,10 +181,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-02T01:49:54Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "rayanalysis",
             "repo": "panda3d-complexpbr",
-            "stars": 33,
+            "stars": 34,
             "topics": [
               "ibl",
               "pbr",
@@ -372,7 +372,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:55:34.999Z",
+    "last_updated": "2026-12-03T10:23:35.454Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources for using Panda3D",
